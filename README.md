@@ -28,4 +28,4 @@ Jira et GitHub dans le cadre d'une gestion de projet Agile/Scrum.
 - Commits liés aux tickets Jira via la clé SCRUM-2
 
 ## 👨‍💻 Auteur
-**Ghaith Briki** — Étudiant en développement informatique, ISET Sousse
+**Ghaith Briki** — Étudiant en science informatique,
